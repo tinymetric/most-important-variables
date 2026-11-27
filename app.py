@@ -256,6 +256,7 @@ if uploaded_file is not None:
                     target=target,
                     session_id=42,
                     fold=3,
+                    n_jobs=1,
                     verbose=False
                 )
 
@@ -274,6 +275,7 @@ if uploaded_file is not None:
                     target=target,
                     session_id=42,
                     fold=3,
+                    n_jobs=1,
                     verbose=False
                 )
 
